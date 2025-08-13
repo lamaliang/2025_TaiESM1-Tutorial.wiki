@@ -16,7 +16,7 @@ Taiwan Earth System Model 1
 6. ./setup.case.csh  
 
 ### 環境配置檢查  
-7. cd f09.F2000.ESMclass.t01 
+7. cd f09.B1850.ESMclass.t01 
 8. ./cesm_setup  
 
 ### 修改模擬時間，從模擬五天改為一個年(擇一)：使用xmlchange   
@@ -28,16 +28,16 @@ Taiwan Earth System Model 1
 10. STOP_OPTION 從ndays改為'__nyears__' ; STOP_N 從5改為'__1'__  
 
 ### compiler TaiESM1  
-11. ./f09.F2000.ESMclass.t01.build
+11. ./f09.B1850.ESMclass.t01.build
 
 ### 使用排成軟體將模擬程式送出去  
-12. vi f09.F2000.ESMclass.t01.run 
+12. vi f09.B1850.ESMclass.t01.run 
 
 ### 根據cpu數量使用不同的queue 
 13. 修改第六行 #SBATCH -p '__ct1k__' or '__ct2k__'等等之類的
 
 ### 將job丟置排程系統上
-14. ./f09.F2000.ESMclass.t01.submit
+14. ./f09.B1850.ESMclass.t01.submit
 
 ### 檢查模擬情況 
 15. cat or tail -f run/cesm.log.xxxxxx-xxxxxx
